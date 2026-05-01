@@ -1,0 +1,15 @@
+# Defensive — nothing here uses env files today, but block them in case
+# a contributor adds one.
+.env
+.env.*
+!.env.example
+
+# OS / editor noise
+.DS_Store
+*.swp
+
+# Local secrets / credentials
+*.key
+*.pem
+service-account*.json
+credentials*.json
